@@ -40,7 +40,7 @@ app.post("/register", async (req, res) => {
 app.post("/login", async (req, res) => {
   try {
     const { email, password } = req.body;
-    const lookup = await fetch(`${userServiceUrl}/internal/users/by-email/${encodeURIComponent(email)}`);
+    const lookup = await fetch(`${userServiceUrl}/internal/users/by-e-mail/${encodeURIComponent(email)}`);
     const payload = await lookup.json();
 
     if (!lookup.ok || !payload.user || payload.user.password !== password) {
