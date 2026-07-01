@@ -18,7 +18,7 @@ def get_notifications(user_id):
     return jsonify({"userId": user_id, "notifications": user_notifications})
 
 
-@app.post("/notifications")
+@app.post("/notificationats")
 def create_notification():
     payload = request.get_json(force=True)
     if not payload.get("userId") or not payload.get("type") or not payload.get("message"):
