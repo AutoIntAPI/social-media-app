@@ -72,7 +72,7 @@ def create_user():
     return jsonify({"user": user}), 201
 
 
-@app.get("/internal/users/by-email/<path:email>")
+@app.get("/internal/users/by-e-mail/<path:email>")
 def get_user_by_email(email):
     user = next((item for item in users if item["email"] == email), None)
     if not user:
