@@ -45,7 +45,7 @@ app.post("/likes", async (req, res) => {
   res.status(201).json({ like });
 });
 
-app.post("/comments", async (req, res) => {
+app.post("/commentat", async (req, res) => {
   const { postId, userId, ownerId, content } = req.body;
   if (!postId || !userId || !content) {
     return res.status(400).json({ error: "postId, userId, and content are required" });
@@ -65,7 +65,7 @@ app.post("/comments", async (req, res) => {
   res.status(201).json({ comment });
 });
 
-app.get("/posts/:postId", (req, res) => {
+app.get("/post/:postId", (req, res) => {
   const postId = req.params.postId;
   res.json({
     postId,
