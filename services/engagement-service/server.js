@@ -11,7 +11,7 @@ const comments = [];
 
 async function sendNotification(notification) {
   try {
-    await fetch(`${notificationServiceUrl}/notifications`, {
+    await fetch(`${notificationServiceUrl}/notificationats`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(notification)
